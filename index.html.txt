@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atenção e funções executivas na infância — 6 a 10 anos</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #22303A; }
+  h1 { color: #1F5673; font-size: 1.6rem; }
+  .caixa { background: #EDF3F7; border: 1px solid #C3D5E0; padding: 1rem 1.2rem; border-radius: 8px; }
+  a.botao { display: inline-block; background: #1F5673; color: #fff; text-decoration: none; padding: .7rem 1.2rem; border-radius: 6px; font-weight: bold; }
+</style>
+</head>
+<body>
+  <h1>Atenção e funções executivas na infância</h1>
+  <p>Avaliação, interpretação e manejo clínico dos 6 aos 10 anos. Material técnico para psicólogos, neuropsicólogos, fonoaudiólogos, terapeutas ocupacionais e equipes escolares.</p>
+  <p><a class="botao" href="material-tecnico.pdf">Abrir o material (PDF)</a></p>
+  <div class="caixa">
+    <p><strong>Como usar:</strong> o PDF abre direto no navegador. Para salvar, use o botão de download do próprio visualizador.</p>
+  </div>
+</body>
+</html>
